@@ -8,7 +8,7 @@ Source: [AI Learning Plan](https://chatgpt.com/c/6af3faaf-412c-83e8-b1da-1596fd1
 
 I have built a working AI store support chatbot. It remembers the current conversation, clears it on request, answers supplied policy questions, acknowledges missing information, and passed the user's policy-conflict and capability checks.
 
-**Next milestone: stage the project files and create the first local Git commit.**
+**Next milestone: connect the local portfolio to the verified private GitHub repository and push the main branch.**
 
 The saved `01-support-chatbot/app.py` contains an AI chatbot using the OpenAI Responses API and `gpt-6-luna`. The user confirmed saving the API key privately, adding API credits, and receiving real chatbot replies. The user also confirmed both live checks: follow-up questions use the earlier conversation, and starting a new conversation clears that history. The basic AI connection milestone is complete.
 
@@ -109,6 +109,9 @@ Use the local browser address printed by Streamlit, usually `http://localhost:85
 | November 16, 2026 | User confirmed the policy viewer appears correctly after editing Python. Added README.md with setup, behavior, and completed checks, plus requirements.txt listing the installed direct dependencies. | Review the README and explain the purpose of requirements.txt; then choose a next project milestone |
 | November 16, 2026 | User correctly explained that requirements.txt lists dependencies and store-policies.md supplies business facts. Git is installed, but the portfolio is not yet a Git repository. The portfolio ignore file includes the API key file and virtual environments. | Run git init at the portfolio root and verify the key file is ignored; then create the first local commit |
 | November 16, 2026 | User initialized Git and confirmed the secret file is ignored. Local checks also confirmed both virtual environments are ignored. No files are staged yet. | Stage the intended project files, review the staged filenames, and commit the first working chatbot checkpoint |
+| November 16, 2026 | User confirmed the first Git commit succeeded. The working store chatbot now has a local version checkpoint. | Create a GitHub backup if desired, deciding private versus public visibility before uploading; then move toward the RAG knowledge assistant project |
+| November 16, 2026 | User chose private visibility for the GitHub backup. Connected GitHub username is sarwat1234. No remote is configured; repository creation and upload are pending. | Create an empty private ai-learning-portfolio repository under sarwat1234, without initializing README, ignore rules, or a license; then connect the local repository |
+| November 16, 2026 | User created sarwat1234/ai-learning-portfolio. GitHub confirms private visibility and an empty repository. Local branch is main, no remote exists, and the secret file remains ignored. | Commit the updated progress file, add the GitHub origin, and push main; upload success not yet confirmed |
 
 ### Update after each learning session
 
